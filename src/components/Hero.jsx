@@ -1,8 +1,9 @@
 
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import Button from './ui/Button';
-import introBg from '../assets/intro_image.webp';
+import introBg from '../assets/heroImg.jpeg';
 
 const Hero = () => {
     return (
@@ -12,7 +13,7 @@ const Hero = () => {
                 <img
                     src={introBg}
                     alt="Students studying"
-                    className="w-full h-full object-cover opacity-30"
+                    className="w-full h-full object-cover object-top opacity-30"
                 />
                 <div className="absolute inset-0 bg-gradient-to-b from-transparent to-black/80" />
             </div>
@@ -55,12 +56,16 @@ const Hero = () => {
                         transition={{ duration: 0.6, delay: 0.3 }}
                         className="flex flex-col sm:flex-row items-center justify-center gap-4"
                     >
-                        <Button variant="primary" size="md">
-                            Explore Courses
-                        </Button>
-                        <Button variant="outline" size="md">
-                            Contact Us
-                        </Button>
+                        <a href="#admissions">
+                            <Button variant="primary" size="md">
+                                Get an Admission
+                            </Button>
+                        </a>
+                        {/* <Link to="/contact">
+                            <Button variant="outline" size="md">
+                                Contact Us
+                            </Button>
+                        </Link> */}
                     </motion.div>
                 </div>
             </div>

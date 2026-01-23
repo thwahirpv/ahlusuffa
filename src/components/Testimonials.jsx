@@ -21,7 +21,7 @@ const alumni = [
 
 const Testimonials = () => {
     return (
-        <section id="testimonials" className="py-24 bg-brand-light">
+        <section id="testimonials" className="py-24 md:py-32 bg-brand-light">
             <div className="container mx-auto">
                 <div className="text-center mb-16">
                     <motion.h2
@@ -29,7 +29,7 @@ const Testimonials = () => {
                         whileInView={{ opacity: 1, y: 0 }}
                         className="text-3xl md:text-5xl font-bold font-heading text-brand-dark"
                     >
-                        Alumni Success Stories
+                        Alumni Success <span className="text-brand-gold">Stories</span>
                     </motion.h2>
                 </div>
 

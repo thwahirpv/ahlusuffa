@@ -31,7 +31,7 @@ const leaders = [
 
 const Leadership = () => {
     return (
-        <section id="leadership" className="py-24 bg-slate-50 relative overflow-hidden">
+        <section id="leadership" className="py-24 md:py-32 bg-slate-50 relative overflow-hidden">
             {/* Decorative Background Element */}
             <div className="absolute top-0 right-0 w-64 h-64 bg-brand-green/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2" />
 
@@ -40,7 +40,7 @@ const Leadership = () => {
                     <motion.span
                         initial={{ opacity: 0, y: 10 }}
                         whileInView={{ opacity: 1, y: 0 }}
-                        className="text-brand-gold font-semibold tracking-wider uppercase text-sm"
+                        className="text-brand-green font-semibold tracking-wider uppercase text-sm"
                     >
                         Our Guiding Lights
                     </motion.span>
@@ -49,7 +49,7 @@ const Leadership = () => {
                         whileInView={{ opacity: 1, y: 0 }}
                         className="text-3xl md:text-5xl font-bold font-heading text-brand-dark mt-2"
                     >
-                        Visionary Leadership
+                        Visionary <span className="text-brand-gold">Leadership</span>
                     </motion.h2>
                 </div>
 

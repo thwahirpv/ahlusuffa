@@ -1,11 +1,11 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import Button from './ui/Button';
-import masjidImg from '../assets/masjid.avif'
+import masjidImg from '../assets/masjidInsideImg.jpeg'
 
 const Location = () => {
     return (
-        <section className="relative py-32 bg-slate-900 text-white overflow-hidden">
+        <section className="relative py-24 md:py-32 bg-slate-900 text-white overflow-hidden">
             {/* Background Parallax Placeholder */}
             <div className="absolute inset-0 z-0 opacity-40">
                 <img

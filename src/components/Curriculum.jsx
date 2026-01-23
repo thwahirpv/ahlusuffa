@@ -5,7 +5,7 @@ import { cn } from '../lib/utils';
 
 const Curriculum = () => {
     return (
-        <section id="curriculum" className="py-24 bg-white">
+        <section id="curriculum" className="pt-12 md:pt-16 pb-24 md:pb-32 bg-white">
             <div className="container mx-auto">
                 <div className="text-center mb-16">
                     <motion.span

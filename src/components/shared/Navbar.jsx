@@ -36,7 +36,7 @@ const Navbar = () => {
                         "text-2xl font-bold font-heading",
                         isScrolledOrNotHome ? "text-brand-green" : "text-[#7bbc3c]"
                     )}>
-                        Ahlussuffa Excellency
+                        Ahlussuffa
                     </span>
                 </Link>
 
@@ -56,12 +56,7 @@ const Navbar = () => {
                     ))}
                 </div>
 
-                {/* CTA Button */}
-                <div className="hidden md:block">
-                    <Button variant="secondary" size="sm">
-                        Admissions Open
-                    </Button>
-                </div>
+                {/* CTA Button Removed as per request */}
 
                 {/* Mobile Menu Button */}
                 <button
@@ -92,9 +87,11 @@ const Navbar = () => {
                                     {link.label}
                                 </a>
                             ))}
-                            <Button variant="secondary" className="w-full justify-center">
-                                Admissions Open
-                            </Button>
+                            <a href="/#admissions" onClick={() => setIsOpen(false)} className="w-full">
+                                <Button variant="secondary" className="w-full justify-center">
+                                    Admissions Open
+                                </Button>
+                            </a>
                         </div>
                     </motion.div>
                 )}

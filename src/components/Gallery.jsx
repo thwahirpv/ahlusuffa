@@ -61,7 +61,7 @@ const Gallery = () => {
     const [filter, setFilter] = useState('All');
 
     return (
-        <section id="gallery" className="py-24 bg-brand-light">
+        <section id="gallery" className="py-24 md:py-32 bg-brand-light">
             <div className="container mx-auto">
                 <div className="text-center mb-16">
                     <motion.span

@@ -2,8 +2,8 @@ export const NAV_LINKS = [
   { label: "Home", href: "/" },
   { label: "About", href: "/#about" },
   { label: "Curriculum", href: "/#curriculum" },
-  { label: "Leadership", href: "/#leadership" },
   { label: "Gallery", href: "/#gallery" },
+  { label: "Leadership", href: "/#leadership" },
   { label: "Contact", href: "/contact" },
 ];
 

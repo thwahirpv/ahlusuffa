@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 
 const About = () => {
     return (
-        <section id="about" className="py-24 md:py-32 bg-white">
+        <section id="about" className="pt-24 md:pt-32 pb-12 md:pb-16 bg-white">
             <div className="container mx-auto">
                 <div className="max-w-4xl mx-auto text-center">
                     <motion.h2
