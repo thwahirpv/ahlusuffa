@@ -21,10 +21,10 @@ function App() {
             <main>
               <Hero />
               <About />
-              <Leadership />
               <Curriculum />
-              <Location />
               <Gallery />
+              <Location />
+              <Leadership />
               <Testimonials />
             </main>
             <Footer />
