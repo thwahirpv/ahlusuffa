@@ -36,7 +36,7 @@ const Navbar = () => {
                         "text-2xl font-bold font-heading",
                         isScrolledOrNotHome ? "text-brand-green" : "text-[#7bbc3c]"
                     )}>
-                        Baithar
+                        Ahlussuffa Excellency
                     </span>
                 </Link>
 

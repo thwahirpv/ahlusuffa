@@ -4,8 +4,6 @@ import { MapPin, Phone, Mail, ExternalLink } from 'lucide-react';
 import Navbar from '../components/shared/Navbar';
 import Footer from '../components/shared/Footer';
 import { ACADEMY_INFO } from '../constants';
-
-// Social Media Icons
 import instagramIcon from '../assets/instagram.png';
 import facebookIcon from '../assets/facebook.png';
 import youtubeIcon from '../assets/youtube.png';

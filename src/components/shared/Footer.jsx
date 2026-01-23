@@ -11,7 +11,7 @@ const Footer = () => {
                     <div className="col-span-1 md:col-span-1">
                         <div className="flex items-center gap-3 mb-6">
                             <img src={logo} alt="Baithar Academy Logo" className="w-10 h-10 object-contain brightness-0 invert" />
-                            <span className="text-xl font-bold font-heading text-white">Baithar Academy</span>
+                            <span className="text-xl font-bold font-heading text-white">Ahlussuffa Excellency</span>
                         </div>
                         <p className="text-sm leading-relaxed mb-6">
                             {ACADEMY_INFO.tagline}
