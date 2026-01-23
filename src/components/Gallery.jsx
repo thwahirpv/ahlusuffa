@@ -1,60 +1,64 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
+import { Play } from 'lucide-react';
 import Button from './ui/Button';
 import { cn } from '../lib/utils';
+
+// Import local assets
+import gallery1 from '../assets/gallery/gallery1.jpeg';
+import gallery2 from '../assets/gallery/gallery2.jpeg';
+import gallery3 from '../assets/gallery/gallery3.jpeg';
+import gallery4 from '../assets/gallery/galley4.jpeg'; // Keeping original filename with typo
+import gallery5 from '../assets/gallery/gallery5.mp4';
+import gallery6 from '../assets/gallery/gallery6.jpeg';
 
 const galleryItems = [
     {
         id: 1,
-        src: "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800",
+        type: 'image',
+        src: gallery1,
         category: "Students",
-        size: "large", // spans 2 rows
-        alt: "Students studying together"
+        alt: "Students in classroom"
     },
     {
         id: 2,
-        src: "https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&q=80&w=800",
+        type: 'image',
+        src: gallery2,
         category: "Activities",
-        size: "small",
-        alt: "Reading session"
+        alt: "Group activity"
     },
     {
         id: 3,
-        src: "https://images.unsplash.com/photo-1596706788544-77e43685cb6e?auto=format&fit=crop&q=80&w=800",
+        type: 'image',
+        src: gallery3,
         category: "Campus",
-        size: "small",
-        alt: "Library collection"
+        alt: "Campus grounds"
     },
     {
         id: 4,
-        src: "https://images.unsplash.com/photo-1585036156171-384164a8c675?auto=format&fit=crop&q=80&w=800",
-        category: "Islamic Studies",
-        size: "medium", // spans 2 cols
-        alt: "Holy Quran study"
+        type: 'image',
+        src: gallery4, // large vertical often? or horizontal? Assuming standard crop.
+        category: "Learning",
+        alt: "Student learning"
     },
     {
         id: 5,
-        src: "https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&q=80&w=800",
-        category: "Events",
-        size: "small",
-        alt: "Student gathering"
+        type: 'video',
+        src: gallery5,
+        category: "Highlights",
+        alt: "Academy highlights video"
     },
     {
         id: 6,
-        src: "https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&q=80&w=800",
+        type: 'image',
+        src: gallery6,
         category: "Community",
-        size: "small",
-        alt: "Community engagement"
+        alt: "Community gathering"
     },
 ];
 
 const Gallery = () => {
     const [filter, setFilter] = useState('All');
-    const categories = ['All', 'Students', 'Activities', 'Campus'];
-
-    // For now we just show all, but filter logic can be added if needed.
-    // To keep the masonry layout intact, strict filtering might break the grid structure 
-    // without a masonry library, so we will keep it simple for now or just filter visibility.
 
     return (
         <section id="gallery" className="py-24 bg-brand-light">
@@ -86,11 +90,29 @@ const Gallery = () => {
                             transition={{ duration: 0.5, delay: index * 0.1 }}
                             className="relative group overflow-hidden rounded-2xl shadow-relaxed aspect-[4/3] cursor-pointer"
                         >
-                            <img
-                                src={item.src}
-                                alt={item.alt}
-                                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
-                            />
+                            {/* Media Render Logic */}
+                            {item.type === 'video' ? (
+                                <>
+                                    <video
+                                        src={item.src}
+                                        className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                                        autoPlay
+                                        muted
+                                        loop
+                                        playsInline
+                                    />
+                                    <div className="absolute top-4 right-4 bg-black/50 p-2 rounded-full backdrop-blur-sm">
+                                        <Play size={16} className="text-white fill-white" />
+                                    </div>
+                                </>
+                            ) : (
+                                <img
+                                    src={item.src}
+                                    alt={item.alt}
+                                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                                />
+                            )}
+
                             <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
                                 <div>
                                     <span className="text-white font-bold text-lg block">{item.category}</span>

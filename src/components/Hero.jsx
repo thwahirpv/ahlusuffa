@@ -26,7 +26,7 @@ const Hero = () => {
                         transition={{ duration: 0.6 }}
                     >
                         <span className="inline-block py-1 px-3 rounded-full bg-brand-green/30 text-[#7bbc3c] font-medium text-sm tracking-wide mb-6">
-                            11 Years of Legacy | Integrated Dars & Academic Education
+                            5 Years of Legacy | Integrated Dars & Academic Education
                         </span>
                     </motion.div>
 

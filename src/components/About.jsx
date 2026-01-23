@@ -24,7 +24,7 @@ const About = () => {
                         className="prose prose-lg mx-auto text-slate-600 leading-relaxed"
                     >
                         <p className="mb-6">
-                            For over 11 years, our institution has been a beacon of Islamic and modern education.
+                            For over 5 years, our institution has been a beacon of Islamic and modern education.
                             After four successful years in various locations, we have embarked on a transformative journey
                             at the historic <strong>Baithar Muhyuddeen Kendra Juma Masjid</strong> in Harekala, Mangalore.
                         </p>
