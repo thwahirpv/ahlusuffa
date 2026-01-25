@@ -5,7 +5,7 @@ import logo from '../../assets/logo.png';
 const Footer = () => {
     return (
         <footer id="contact" className="bg-slate-900 text-slate-300 py-16 border-t border-slate-800">
-            <div className="container mx-auto">
+            <div className="container mx-auto px-4">
                 <div className="grid md:grid-cols-4 gap-12">
                     {/* Identity */}
                     <div className="col-span-1 md:col-span-1">

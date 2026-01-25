@@ -11,11 +11,11 @@ import whatsappChannelIcon from '../assets/whatsapp_channel.png';
 
 const Contact = () => {
     return (
-        <div className="font-sans bg-brand-light min-h-screen flex flex-col">
+        <div className="font-sans bg-brand-light min-h-screen flex flex-col overflow-x-hidden">
             <Navbar />
 
             <main className="flex-grow pt-32 pb-24">
-                <div className="container mx-auto">
+                <div className="container mx-auto px-4">
                     <div className="text-center mb-16">
                         <motion.span
                             initial={{ opacity: 0, y: 10 }}
@@ -34,7 +34,7 @@ const Contact = () => {
                         </motion.h2>
                     </div>
 
-                    <div className="grid lg:grid-cols-2 gap-12 items-start">
+                    <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
                         {/* Contact Information */}
                         <motion.div
                             initial={{ opacity: 0, x: -30 }}
@@ -42,7 +42,7 @@ const Contact = () => {
                             transition={{ duration: 0.6 }}
                             className="space-y-8"
                         >
-                            <div className="bg-white p-8 rounded-3xl shadow-relaxed border border-slate-100">
+                            <div className="bg-white p-6 md:p-8 rounded-3xl shadow-relaxed border border-slate-100">
                                 <h3 className="text-2xl font-bold font-heading text-brand-dark mb-6">Contact Details</h3>
 
                                 <div className="space-y-6">
@@ -53,7 +53,7 @@ const Contact = () => {
                                         </div>
                                         <div>
                                             <span className="block text-slate-500 text-sm font-medium uppercase tracking-wide mb-1">Our Location</span>
-                                            <p className="text-brand-dark text-lg leading-relaxed">{ACADEMY_INFO.location}</p>
+                                            <p className="text-brand-dark text-base md:text-lg leading-relaxed">{ACADEMY_INFO.location}</p>
                                         </div>
                                     </div>
 
@@ -69,7 +69,7 @@ const Contact = () => {
                                         </div>
                                         <div>
                                             <span className="block text-slate-500 text-sm font-medium uppercase tracking-wide mb-1">Phone / WhatsApp</span>
-                                            <span className="text-brand-dark text-lg font-bold flex items-center gap-2">
+                                            <span className="text-brand-dark text-base md:text-lg font-bold flex items-center gap-2">
                                                 {ACADEMY_INFO.phone}
                                                 <ExternalLink size={16} className="opacity-0 group-hover:opacity-100 transition-opacity text-brand-gold" />
                                             </span>
@@ -87,7 +87,7 @@ const Contact = () => {
                                         </div>
                                         <div>
                                             <span className="block text-slate-500 text-sm font-medium uppercase tracking-wide mb-1">Email Address</span>
-                                            <span className="text-brand-dark text-lg font-bold flex items-center gap-2">
+                                            <span className="text-brand-dark text-sm md:text-lg font-bold flex items-center gap-2">
                                                 {ACADEMY_INFO.email}
                                                 <ExternalLink size={16} className="opacity-0 group-hover:opacity-100 transition-opacity text-blue-500" />
                                             </span>
@@ -122,13 +122,13 @@ const Contact = () => {
                             initial={{ opacity: 0, x: 30 }}
                             animate={{ opacity: 1, x: 0 }}
                             transition={{ duration: 0.6, delay: 0.2 }}
-                            className="h-full min-h-[500px] rounded-3xl overflow-hidden shadow-relaxed border border-slate-200 relative bg-slate-100"
+                            className="h-full min-h-[300px] md:min-h-[500px] rounded-3xl overflow-hidden shadow-relaxed border border-slate-200 relative bg-slate-100"
                         >
                             <iframe
                                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15556.745499298282!2d74.9080076!3d12.8957444!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba3599ee01683d1%3A0xc3f982944b248a39!2sHarekala%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1706030000000!5m2!1sen!2sin"
                                 width="100%"
                                 height="100%"
-                                style={{ border: 0, minHeight: '500px' }}
+                                style={{ border: 0 }}
                                 allowFullScreen=""
                                 loading="lazy"
                                 referrerPolicy="no-referrer-when-downgrade"

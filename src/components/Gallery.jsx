@@ -123,11 +123,11 @@ const Gallery = () => {
                     ))}
                 </div>
 
-                <div className="mt-12 text-center">
+                {/* <div className="mt-12 text-center">
                     <Button variant="outline" className="border-slate-300 text-slate-600 hover:border-brand-green hover:text-brand-green">
                         View Full Gallery
                     </Button>
-                </div>
+                </div> */}
             </div>
         </section>
     );

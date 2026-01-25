@@ -21,12 +21,12 @@ const Navbar = () => {
         return () => window.removeEventListener('scroll', handleScroll);
     }, []);
 
-    const isScrolledOrNotHome = scrolled || !isHome;
+    const isScrolledOrNotHome = scrolled || !isHome || isOpen;
 
     return (
         <nav className={cn(
             "fixed top-0 w-full z-50 transition-all duration-300",
-            isScrolledOrNotHome ? "bg-white/90 backdrop-blur-md shadow-sm py-4" : "bg-transparent py-6"
+            isScrolledOrNotHome ? "bg-white/90 backdrop-blur-md shadow-sm py-6" : "bg-transparent py-6"
         )}>
             <div className="container mx-auto flex justify-between items-center">
                 {/* Logo */}
@@ -60,7 +60,7 @@ const Navbar = () => {
 
                 {/* Mobile Menu Button */}
                 <button
-                    className="md:hidden text-brand-green"
+                    className={`md:hidden ${isScrolledOrNotHome ? 'text-brand-green' : 'text-[#7bbc3c]'}`}
                     onClick={() => setIsOpen(!isOpen)}
                 >
                     {isOpen ? <X size={28} /> : <Menu size={28} />}
@@ -74,24 +74,20 @@ const Navbar = () => {
                         initial={{ opacity: 0, height: 0 }}
                         animate={{ opacity: 1, height: 'auto' }}
                         exit={{ opacity: 0, height: 0 }}
-                        className="md:hidden bg-white border-b border-gray-100 overflow-hidden"
+                        className="md:hidden bg-transparent  overflow-hidden"
                     >
-                        <div className="container mx-auto py-6 flex flex-col gap-4">
+                        <div className="container mx-auto py-6 flex flex-col gap-6">
                             {NAV_LINKS.map((link) => (
                                 <a
                                     key={link.label}
                                     href={link.href}
-                                    className="text-lg font-medium text-slate-700 hover:text-brand-green"
+                                    className={`text-lg font-medium text-slate-700 hover:text-brand-green`}
                                     onClick={() => setIsOpen(false)}
                                 >
                                     {link.label}
                                 </a>
                             ))}
-                            <a href="/#admissions" onClick={() => setIsOpen(false)} className="w-full">
-                                <Button variant="secondary" className="w-full justify-center">
-                                    Admissions Open
-                                </Button>
-                            </a>
+
                         </div>
                     </motion.div>
                 )}

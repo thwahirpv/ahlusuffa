@@ -2,6 +2,11 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { BookOpen, GraduationCap } from 'lucide-react';
 import { cn } from '../lib/utils';
+import { IoBookOutline } from "react-icons/io5";
+
+
+import kitabsImage from '../assets/kitabs.jpg';
+import academicBooksImage from '../assets/academic_books.jpg';
 
 const Curriculum = () => {
     return (
@@ -27,7 +32,7 @@ const Curriculum = () => {
                     </p>
                 </div>
 
-                <div className="grid md:grid-cols-2 gap-8 md:gap-0 relative rounded-3xl overflow-hidden shadow-2xl">
+                <div className="grid md:grid-cols-2 gap- md:gap-0 relative rounded-3xl overflow-hidden shadow-2xl">
                     {/* Islamic Studies */}
                     <motion.div
                         initial={{ opacity: 0, x: -50 }}
@@ -38,7 +43,15 @@ const Curriculum = () => {
                         <div className="absolute inset-0 bg-brand-green opacity-90 group-hover:opacity-100 transition-opacity" />
 
                         {/* Pattern overlay */}
-                        <div className="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/arabesque.png')]"></div>
+                        <div
+                            className="absolute inset-0 opacity-20 mix-blend-overlay"
+                            style={{
+                                backgroundImage: `url(${kitabsImage})`,
+                                backgroundSize: 'cover',
+                                backgroundPosition: 'center'
+                            }}
+                        >
+                        </div>
 
                         <div className="relative z-10">
                             <div className="w-20 h-20 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-6 backdrop-blur-sm">
@@ -62,7 +75,14 @@ const Curriculum = () => {
                         className="bg-slate-900 text-white p-12 md:p-16 flex flex-col justify-center items-center text-center group relative overflow-hidden"
                     >
                         {/* Pattern overlay */}
-                        <div className="absolute inset-0 opacity-5 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
+                        <div
+                            className="absolute inset-0 opacity-20 mix-blend-soft-light"
+                            style={{
+                                backgroundImage: `url(${academicBooksImage})`,
+                                backgroundSize: 'cover',
+                                backgroundPosition: 'center'
+                            }}
+                        ></div>
 
                         <div className="relative z-10">
                             <div className="w-20 h-20 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-6 backdrop-blur-sm">

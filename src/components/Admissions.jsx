@@ -37,9 +37,9 @@ const Admissions = () => {
                             <a
                                 href={admissionForm}
                                 download="Ahlussuffa_Admission_Form.pdf"
-                                className="group relative inline-flex h-12 items-center justify-center overflow-hidden rounded-full bg-brand-green px-8 font-medium text-white transition-all duration-300 hover:bg-brand-dark hover:shadow-lg hover:-translate-y-1"
+                                className="group relative inline-flex h-14 md:h-12 items-center justify-center overflow-hidden rounded-full bg-brand-green px-8 font-medium text-white transition-all duration-300 hover:bg-brand-dark hover:shadow-lg hover:-translate-y-1"
                             >
-                                <span className="mr-2">Download Admission Form</span>
+                                <span className="mr-2 text-sm md:text-base">Download Admission Form</span>
                                 <FileDown size={20} className="group-hover:animate-bounce" />
                             </a>
 

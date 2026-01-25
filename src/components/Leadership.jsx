@@ -16,7 +16,7 @@ const leaders = [
     {
         name: "Ustad Muhammad Arshad Noorani Kamil Saqafi",
         role: "Founder",
-        title: "",
+        title: "Noorani Kamil Saqafi",
         image: arshadImg,
         placeholder: true
     },

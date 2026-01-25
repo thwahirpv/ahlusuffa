@@ -25,7 +25,12 @@ const Location = () => {
                     <p className="text-lg md:text-xl text-slate-200 max-w-2xl mx-auto mb-10 leading-relaxed">
                         Nestled in the historic grounds of Baithar Muhyuddeen Kendra Juma Masjid, our campus offers a serene environment dedicated to spiritual and intellectual growth.
                     </p>
-                    <Button variant="primary" size="md" className="bg-slate-200 text-brand-green hover:bg-slate-100">
+                    <Button
+                        variant="primary"
+                        size="md"
+                        className="bg-slate-200 text-brand-green hover:bg-slate-100"
+                        onClick={() => document.getElementById('admissions')?.scrollIntoView({ behavior: 'smooth' })}
+                    >
                         Visit Our Campus
                     </Button>
                 </motion.div>
